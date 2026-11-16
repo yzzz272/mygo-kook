@@ -1,5 +1,7 @@
 # mygo-kook — KOOK Web（Windows x64 桌面封装）
 
+> **AI 生成声明：本项目的封装代码、文档与构建配置由 AI 生成和整理。**
+
 这是一个用 [MyGo](https://mygo.run/) 写的 KOOK 网页桌面壳：一个原生 Windows 窗口直接加载 KOOK 官方网站。没有本地镜像、没有前端构建、没有注入脚本，也不伪造 Electron/KOOK User-Agent。
 
 ## 快速开始

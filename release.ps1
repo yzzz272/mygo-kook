@@ -65,6 +65,8 @@ $exeHash = (Get-FileHash -Algorithm SHA256 -LiteralPath $exe).Hash
 $notes = @"
 # mygo-kook v$version (Windows x64)
 
+> **AI 生成声明：本项目的封装代码、文档与构建配置由 AI 生成和整理。**
+
 KOOK Web 的桌面封装：一个原生 Windows 窗口直接加载 KOOK 官方网站。
 
 ## 下载
