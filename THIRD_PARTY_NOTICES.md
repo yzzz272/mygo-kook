@@ -1,6 +1,6 @@
 # Third-party notices
 
-`mygo-music` (the KOOK Web desktop wrapper) is licensed under the MIT License;
+`mygo-kook` (the KOOK Web desktop wrapper) is licensed under the MIT License;
 see [LICENSE](LICENSE).
 
 The distributed `KOOK-Web.exe` is a statically linked Go binary. It contains

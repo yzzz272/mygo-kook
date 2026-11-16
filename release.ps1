@@ -1,6 +1,6 @@
 # Packages the local release assets under build\release (ignored by git):
 #
-#   mygo-music-v<version>-windows-amd64.zip   KOOK-Web.exe + README + LICENSE + THIRD_PARTY_NOTICES.md
+#   mygo-kook-v<version>-windows-amd64.zip   KOOK-Web.exe + README + LICENSE + THIRD_PARTY_NOTICES.md
 #   SHA256SUMS.txt                            hashes of the archive and the loose executable
 #   RELEASE_NOTES-v<version>.md               prose for the GitHub Release body
 #
@@ -35,7 +35,7 @@ $version = $Matches[1]
 
 $releaseDir = Join-Path $root "build\release"
 $stage = Join-Path $releaseDir "stage"
-$zipName = "mygo-music-v$version-windows-amd64.zip"
+$zipName = "mygo-kook-v$version-windows-amd64.zip"
 $zipPath = Join-Path $releaseDir $zipName
 
 New-Item -ItemType Directory -Force -Path $releaseDir | Out-Null
@@ -63,7 +63,7 @@ $exeHash = (Get-FileHash -Algorithm SHA256 -LiteralPath $exe).Hash
 ) | Set-Content -Encoding ascii -LiteralPath (Join-Path $releaseDir "SHA256SUMS.txt")
 
 $notes = @"
-# mygo-music v$version (Windows x64)
+# mygo-kook v$version (Windows x64)
 
 KOOK Web 的桌面封装：一个原生 Windows 窗口直接加载 KOOK 官方网站。
 

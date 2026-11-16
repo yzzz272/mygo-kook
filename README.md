@@ -1,10 +1,10 @@
-# mygo-music — KOOK Web（Windows x64 桌面封装）
+# mygo-kook — KOOK Web（Windows x64 桌面封装）
 
-仓库名 `mygo-music` 只是项目名，**这不是音乐播放器**。它是一个用 [MyGo](https://mygo.run/) 写的 KOOK 网页桌面壳：一个原生 Windows 窗口直接加载 KOOK 官方网站。没有本地镜像、没有前端构建、没有注入脚本，也不伪造 Electron/KOOK User-Agent。
+这是一个用 [MyGo](https://mygo.run/) 写的 KOOK 网页桌面壳：一个原生 Windows 窗口直接加载 KOOK 官方网站。没有本地镜像、没有前端构建、没有注入脚本，也不伪造 Electron/KOOK User-Agent。
 
 ## 快速开始
 
-1. 从 [Releases](https://github.com/yzzz272/mygo-music/releases) 下载 `mygo-music-v0.1.0-windows-amd64.zip` 并解压（内含 `KOOK-Web.exe`、`README.md`、`LICENSE`、`THIRD_PARTY_NOTICES.md`）。
+1. 从 [Releases](https://github.com/yzzz272/mygo-kook/releases) 下载 `mygo-kook-v0.1.0-windows-amd64.zip` 并解压（内含 `KOOK-Web.exe`、`README.md`、`LICENSE`、`THIRD_PARTY_NOTICES.md`）。
 2. 双击 `KOOK-Web.exe`，首次打开会显示 KOOK 扫码登录页。
 3. 用 KOOK 手机客户端扫码登录即可；登录状态保存在本机配置目录（跨重启保留尚未实测）。
 
@@ -77,6 +77,6 @@ pwsh -File release.ps1 -SkipBuild   # 直接打包已有的 build\KOOK-Web.exe
 
 ## 许可与 KOOK 的关系
 
-- 本项目采用 [MIT License](LICENSE)，版权归 mygo-music contributors。
+- 本项目采用 [MIT License](LICENSE)，版权归 mygo-kook contributors。
 - 本项目与 KOOK 官方**没有任何关系**，不是官方客户端，也未获其背书；KOOK 名称与相关资产归其权利人所有。本仓库和发布包都不包含 KOOK 的代码、图标或其他资产，运行时只是加载 KOOK 官网。
 - 发布包内含 MyGo、purego、golang.org/x/* 与 Go 运行时的代码，其许可声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，随发布包一同分发。
