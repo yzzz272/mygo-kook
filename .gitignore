@@ -1,0 +1,17 @@
+# Build output and local release packages
+/build/
+
+# Go toolchain or caches kept beside the repository
+/tools/
+/.cache/
+
+# Private runtime state (WebView2 profile, cookies, tokens) if it ever lands here
+/WebView2/
+/profile/
+
+# Local noise
+*.log
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
